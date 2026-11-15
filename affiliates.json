@@ -1,26 +1,34 @@
 {
   "crypto": {
-    "headline": "⚡ Актуальный доступ к торговому терминалу, ботам и бонусам 2026",
-    "body": "Канал/ресурс переехал на обновлённую инфраструктуру.\n\n✅ <b>Алгоритмический терминал и P2P/Фьючерс сканер:</b> доступ открыт\n🎁 <b>Бонус до $30,000 + скидка 20% на комиссии</b> для новых аккаунтов по партнёрской ссылке ниже:",
-    "btn_primary_text": "🚀 Забрать бонус Bybit / BingX (до $30,000)",
-    "btn_primary_url": "https://partner.bybit.com/b/YOUR_REF_CODE",
-    "btn_secondary_text": "📊 Открыть AI Quant Terminal",
-    "btn_secondary_url": "https://t.me/YOUR_MAIN_BOT_OR_CHANNEL"
+    "channel_title": "Crypto Algo & P2P Terminal | Бонусы и Боты",
+    "channel_about": "Актуальный шлюз: торговые боты, P2P/фьючерс сканер и партнёрские бонусы до $30,000.",
+    "headline": "⚡ Внимание: старый адрес архивирован. Актуальный доступ к ботам и бонусам 2026:",
+    "body": "Ресурс переехал на обновлённую инфраструктуру.\n\n🎁 <b>Bybit (Бонус до $30,000 + скидки на комиссии):</b> код <code>VLP1RRR</code>\n🤖 <b>Авто-снайпер и копитрейдинг бот (Solana / ETH / BSC):</b> @maestro (код <code>REF-60JESE</code>)\n💳 <b>Виртуальные карты Visa/Mastercard для крипто и сервисов:</b> @WantToPayBot\n\n👇 <b>Выберите нужный инструмент по кнопкам ниже:</b>",
+    "btn_primary_text": "🚀 Забрать бонус Bybit (до $30,000)",
+    "btn_primary_url": "https://www.bybit.com/invite?ref=VLP1RRR&medium=referral&utm_campaign=evergreen&share_to=link",
+    "btn_secondary_text": "🤖 Запустить Снайпер-Бот / Карты оплаты",
+    "btn_secondary_url": "https://telegram.me/WantToPayBot?start=w17851188--DF03B"
   },
   "vpn": {
-    "headline": "🛡 Рабочий высокоскоростной VPN / VLESS (4K YouTube & Discord без ограничений)",
-    "body": "Старый адрес был обновлён. Актуальные ключи подключения (VLESS / Reality / Outline) с защитой от DPI доступны в основном боте:\n\n• Скорость до 1 Гбит/с (YouTube 4K без буферизации)\n• Работает на iOS, Android, Windows, macOS и роутерах\n• Бесплатный тестовый период в 1 клик:",
-    "btn_primary_text": "🔑 Получить VLESS / VPN ключ за 10 сек",
-    "btn_primary_url": "https://t.me/YOUR_VPN_PARTNER_BOT?start=ref_ghost",
-    "btn_secondary_text": "🌐 Купить чистые прокси (Арбитраж / Мультиакк)",
-    "btn_secondary_url": "https://proxy6.net/?r=YOUR_REF_CODE"
+    "channel_title": "Быстрый VPN & Прокси | YouTube 4K / Обход блокировок",
+    "channel_about": "Рабочие ключи VPN без ограничений скорости и чистые прокси со скидкой 5% по купону BESTPROXY.",
+    "headline": "🛡 Старый адрес архивирован. Рабочий высокоскоростной VPN и Прокси 2026:",
+    "body": "Выдача ключей доступа и чистых прокси переехала в автоматический шлюз:\n\n• <b>HitVPN в Telegram:</b> подключение в 1 клик (YouTube 4K, Discord, Instagram без тормозов на iOS/Android/ПК)\n• <b>Индивидуальные прокси (IPv4 / IPv6 / Резидентские):</b> скидка <b>5%</b> по промокоду <code>BESTPROXY</code>\n\n👇 <b>Нажмите кнопку ниже для мгновенного подключения:</b>",
+    "btn_primary_text": "🔑 Подключить быстрый VPN в 1 клик",
+    "btn_primary_url": "https://t.me/hiitvpnbbot?start=ref3jCyU0Yi",
+    "btn_secondary_text": "🌐 Купить чистые Прокси (-5% код BESTPROXY)",
+    "btn_secondary_url": "https://proxy6.net/?r=1089082"
   },
   "pay_steam": {
-    "headline": "💳 Мгновенное пополнение Steam и оплата зарубежных сервисов (ChatGPT, Midjourney, AppStore)",
-    "body": "Актуальный шлюз моментального пополнения с минимальной комиссией (СБП / USDT):\n\n• Пополнение баланса Steam (РФ / Казахстан / Турция) за 15 секунд\n• Виртуальные карты Visa/Mastercard для подписок ChatGPT Plus, Claude, Spotify",
-    "btn_primary_text": "🎮 Пополнить Steam / Выпустить карту",
-    "btn_primary_url": "https://t.me/YOUR_PAYMENT_PARTNER_BOT?start=ref_ghost",
-    "btn_secondary_text": "💬 Поддержка 24/7",
-    "btn_secondary_url": "https://t.me/YOUR_MAIN_BOT_OR_CHANNEL"
+    "channel_title": "Оплата ChatGPT, Steam и Зарубежных Сервисов 24/7",
+    "channel_about": "Виртуальные карты Visa/Mastercard, ChatGPT без VPN и пополнение Steam с минимальной комиссией.",
+    "headline": "💳 Старый адрес архивирован. Обновлённый шлюз оплаты сервисов, ChatGPT и Steam:",
+    "body": "Выпуск зарубежных карт, доступ к нейросетям и пополнение Steam переехали на новые автоматические боты:\n\n• <b>Виртуальные карты Visa/Mastercard (Apple, Google, зарубежные подписки):</b> моментальный выпуск в Telegram\n• <b>ChatGPT + Midjourney + Claude на русском без VPN:</b> прямой доступ\n• <b>Пополнение Steam по СБП за 15 секунд:</b> официальное мини-приложение\n\n👇 <b>Выберите нужный сервис ниже:</b>",
+    "btn_primary_text": "💳 Выпустить карту Visa/MC (WantToPay)",
+    "btn_primary_url": "https://telegram.me/WantToPayBot?start=w17851188--DF03B",
+    "btn_secondary_text": "🎮 Пополнить Steam / 🤖 ChatGPT без VPN",
+    "btn_secondary_url": "https://t.me/b2b_kupikod_bot/Steamw?startapp=pk_456429284_mwhuafat",
+    "btn_tertiary_text": "🧠 Открыть ChatGPT & Midjourney без VPN",
+    "btn_tertiary_url": "https://ask.chadgpt.ru/ref/2734f2ffaddc4105"
   }
 }
