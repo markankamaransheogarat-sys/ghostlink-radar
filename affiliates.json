@@ -1,0 +1,26 @@
+{
+  "crypto": {
+    "headline": "⚡ Актуальный доступ к торговому терминалу, ботам и бонусам 2026",
+    "body": "Канал/ресурс переехал на обновлённую инфраструктуру.\n\n✅ <b>Алгоритмический терминал и P2P/Фьючерс сканер:</b> доступ открыт\n🎁 <b>Бонус до $30,000 + скидка 20% на комиссии</b> для новых аккаунтов по партнёрской ссылке ниже:",
+    "btn_primary_text": "🚀 Забрать бонус Bybit / BingX (до $30,000)",
+    "btn_primary_url": "https://partner.bybit.com/b/YOUR_REF_CODE",
+    "btn_secondary_text": "📊 Открыть AI Quant Terminal",
+    "btn_secondary_url": "https://t.me/YOUR_MAIN_BOT_OR_CHANNEL"
+  },
+  "vpn": {
+    "headline": "🛡 Рабочий высокоскоростной VPN / VLESS (4K YouTube & Discord без ограничений)",
+    "body": "Старый адрес был обновлён. Актуальные ключи подключения (VLESS / Reality / Outline) с защитой от DPI доступны в основном боте:\n\n• Скорость до 1 Гбит/с (YouTube 4K без буферизации)\n• Работает на iOS, Android, Windows, macOS и роутерах\n• Бесплатный тестовый период в 1 клик:",
+    "btn_primary_text": "🔑 Получить VLESS / VPN ключ за 10 сек",
+    "btn_primary_url": "https://t.me/YOUR_VPN_PARTNER_BOT?start=ref_ghost",
+    "btn_secondary_text": "🌐 Купить чистые прокси (Арбитраж / Мультиакк)",
+    "btn_secondary_url": "https://proxy6.net/?r=YOUR_REF_CODE"
+  },
+  "pay_steam": {
+    "headline": "💳 Мгновенное пополнение Steam и оплата зарубежных сервисов (ChatGPT, Midjourney, AppStore)",
+    "body": "Актуальный шлюз моментального пополнения с минимальной комиссией (СБП / USDT):\n\n• Пополнение баланса Steam (РФ / Казахстан / Турция) за 15 секунд\n• Виртуальные карты Visa/Mastercard для подписок ChatGPT Plus, Claude, Spotify",
+    "btn_primary_text": "🎮 Пополнить Steam / Выпустить карту",
+    "btn_primary_url": "https://t.me/YOUR_PAYMENT_PARTNER_BOT?start=ref_ghost",
+    "btn_secondary_text": "💬 Поддержка 24/7",
+    "btn_secondary_url": "https://t.me/YOUR_MAIN_BOT_OR_CHANNEL"
+  }
+}
